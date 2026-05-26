@@ -2,7 +2,7 @@
 
 ## Document Status
 
-**Status:** Draft planning document **Purpose:** Establish the product concept, domain model, financial architecture, MVP scope, phased roadmap, initial data model, and open decisions for TravelCORE. **Companion documents:** TravelCORE Canonical Vocabulary and Domain Language (planned); [02-domain-model-summary.md](./02-domain-model-summary.md); [01-booking-commercial-profiles-and-fi-emission.md](./01-booking-commercial-profiles-and-fi-emission.md); [scenarios/README.md](./scenarios/README.md) (worked examples)
+**Status:** Draft planning document **Purpose:** Establish the product concept, domain model, financial architecture, MVP scope, phased roadmap, initial data model, and open decisions for TravelCORE. **Companion documents:** TravelCORE Canonical Vocabulary and Domain Language (planned); [02-domain-model-summary.md](./02-domain-model-summary.md); [03-implementation-conventions.md](./03-implementation-conventions.md); [01-booking-commercial-profiles-and-fi-emission.md](./01-booking-commercial-profiles-and-fi-emission.md); [scenarios/README.md](./scenarios/README.md) (worked examples)
 
 ---
 

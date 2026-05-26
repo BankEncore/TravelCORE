@@ -5,6 +5,7 @@ Worked examples for validating the domain model, commercial profiles, and financ
 ## Companion documents
 
 - [02-domain-model-summary.md](../02-domain-model-summary.md) — consolidated overview
+- [03-implementation-conventions.md](../03-implementation-conventions.md) — Rails/DB conventions
 - [00-travelcore-concept-and-architecture-plan.md](../00-travelcore-concept-and-architecture-plan.md)
 - [01-booking-commercial-profiles-and-fi-emission.md](../01-booking-commercial-profiles-and-fi-emission.md)
 

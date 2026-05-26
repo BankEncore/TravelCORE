@@ -284,6 +284,7 @@ Index and fixture names: [scenarios/README.md](./scenarios/README.md).
 | [00-travelcore-concept-and-architecture-plan.md](./00-travelcore-concept-and-architecture-plan.md) | Full vision, roadmap, conceptual schema |
 | [01-booking-commercial-profiles-and-fi-emission.md](./01-booking-commercial-profiles-and-fi-emission.md) | Profile → Financial Item matrix |
 | **02-domain-model-summary.md** (this file) | Consolidated overview |
+| [03-implementation-conventions.md](./03-implementation-conventions.md) | Rails/DB naming, `agency_id`, money, enums |
 | [scenarios/README.md](./scenarios/README.md) | Scenario index and test fixtures |
 
 ---
